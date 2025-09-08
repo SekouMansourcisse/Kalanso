@@ -16,7 +16,8 @@ const DashboardCard = ({ title, value, change, trend, icon: Icon, color }: Dashb
     blue: 'from-blue-500 to-blue-600 text-blue-600',
     violet: 'from-violet-500 to-violet-600 text-violet-600',
     green: 'from-green-500 to-green-600 text-green-600',
-    orange: 'from-orange-500 to-orange-600 text-orange-600'
+    orange: 'from-orange-500 to-orange-600 text-orange-600',
+    red: 'from-red-500 to-red-600 text-red-600'
   };
 
   const trendColor = trend === 'up' ? 'text-green-600' : 'text-red-600';

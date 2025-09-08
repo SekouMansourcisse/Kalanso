@@ -8,8 +8,20 @@ import DashboardLayout from './components/layout/DashboardLayout';
 import SuperAdminDashboard from './pages/dashboard/SuperAdminDashboard';
 import SchoolAdminDashboard from './pages/dashboard/SchoolAdminDashboard';
 import TeacherDashboard from './pages/dashboard/TeacherDashboard';
+import MyClassesPage from './pages/dashboard/MyClassesPage';
+import MyStudentsPage from './pages/dashboard/MyStudentsPage';
+import GradesEntryPage from './pages/dashboard/GradesEntryPage';
+import HomeworkPage from './pages/dashboard/HomeworkPage';
+import ResourcesPage from './pages/dashboard/ResourcesPage';
+import StatsPage from './pages/dashboard/StatsPage';
 import ParentDashboard from './pages/dashboard/ParentDashboard';
+import ChildrenPage from './pages/dashboard/ChildrenPage';
+import MessagesPage from './pages/dashboard/MessagesPage';
 import StudentDashboard from './pages/dashboard/StudentDashboard';
+import MyGradesPage from './pages/dashboard/MyGradesPage';
+import CalculatorPage from './pages/dashboard/CalculatorPage';
+import RewardsPage from './pages/dashboard/RewardsPage';
+import NotificationsPage from './pages/dashboard/NotificationsPage'; // Ajout de l'importation
 import SchoolsPage from './pages/dashboard/SchoolsPage';
 import UsersPage from './pages/dashboard/UsersPage';
 import SubscriptionsPage from './pages/dashboard/SubscriptionsPage';
@@ -43,8 +55,20 @@ function App() {
               <Route path="super-admin" element={<SuperAdminDashboard />} />
               <Route path="school-admin" element={<SchoolAdminDashboard />} />
               <Route path="teacher" element={<TeacherDashboard />} />
+              <Route path="my-classes" element={<MyClassesPage />} />
+              <Route path="my-students" element={<MyStudentsPage />} />
+              <Route path="grades-entry" element={<GradesEntryPage />} />
+              <Route path="homework" element={<HomeworkPage />} />
+              <Route path="resources" element={<ResourcesPage />} />
+              <Route path="stats" element={<StatsPage />} />
               <Route path="parent" element={<ParentDashboard />} />
+              <Route path="children" element={<ChildrenPage />} />
+              <Route path="messages" element={<MessagesPage />} />
               <Route path="student" element={<StudentDashboard />} />
+              <Route path="my-grades" element={<MyGradesPage />} />
+              <Route path="calculator" element={<CalculatorPage />} />
+              <Route path="rewards" element={<RewardsPage />} />
+              <Route path="notifications" element={<NotificationsPage />} /> {/* Ajout de la route */}
               <Route path="schools" element={<SchoolsPage />} />
               <Route path="users" element={<UsersPage />} />
               <Route path="subscriptions" element={<SubscriptionsPage />} />

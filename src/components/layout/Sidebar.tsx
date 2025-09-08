@@ -41,278 +41,60 @@ const Sidebar = () => {
     
     const menusByRole = {
       'super-admin': [
-        {
-          title: 'Tableau de Bord',
-          icon: LayoutDashboard,
-          path: '/dashboard/super-admin',
-          badge: null
-        },
-        {
-          title: 'Écoles',
-          icon: School,
-          path: '/dashboard/schools',
-          badge: '156'
-        },
-        {
-          title: 'Utilisateurs',
-          icon: Users,
-          path: '/dashboard/users',
-          badge: '2,847'
-        },
-        {
-          title: 'Abonnements',
-          icon: CreditCard,
-          path: '/dashboard/subscriptions',
-          badge: '12'
-        },
-        {
-          title: 'Analyses',
-          icon: BarChart3,
-          path: '/dashboard/analytics',
-          badge: null
-        },
-        {
-          title: 'Support',
-          icon: MessageSquare,
-          path: '/dashboard/support',
-          badge: '24'
-        },
-        {
-          title: 'Paramètres',
-          icon: Settings,
-          path: '/dashboard/settings',
-          badge: null
-        }
+        { title: 'Tableau de Bord', icon: LayoutDashboard, path: '/dashboard/super-admin', badge: null },
+        { title: 'Écoles', icon: School, path: '/dashboard/schools', badge: '156' },
+        { title: 'Utilisateurs', icon: Users, path: '/dashboard/users', badge: '2,847' },
+        { title: 'Abonnements', icon: CreditCard, path: '/dashboard/subscriptions', badge: '12' },
+        { title: 'Analyses', icon: BarChart3, path: '/dashboard/analytics', badge: null },
+        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: '24' },
+        { title: 'Paramètres', icon: Settings, path: '/dashboard/settings', badge: null }
       ],
       'school-admin': [
-        {
-          title: 'Tableau de Bord',
-          icon: LayoutDashboard,
-          path: '/dashboard/school-admin',
-          badge: null
-        },
-        {
-          title: 'Élèves',
-          icon: Users,
-          path: '/dashboard/students',
-          badge: '450'
-        },
-        {
-          title: 'Professeurs',
-          icon: GraduationCap,
-          path: '/dashboard/teachers',
-          badge: '28'
-        },
-        {
-          title: 'Classes',
-          icon: School,
-          path: '/dashboard/classes',
-          badge: null
-        },
-        {
-          title: 'Notes & Bulletins',
-          icon: FileText,
-          path: '/dashboard/grades',
-          badge: null
-        },
-        {
-          title: 'Présences',
-          icon: UserCheck,
-          path: '/dashboard/attendance',
-          badge: null
-        },
-        {
-          title: 'Planning',
-          icon: Calendar,
-          path: '/dashboard/schedule',
-          badge: null
-        },
-        {
-          title: 'Paiements',
-          icon: CreditCard,
-          path: '/dashboard/payments',
-          badge: '8'
-        },
-        {
-          title: 'Rapports',
-          icon: BarChart3,
-          path: '/dashboard/reports',
-          badge: null
-        },
-        {
-          title: 'Paramètres',
-          icon: Settings,
-          path: '/dashboard/settings',
-          badge: null
-        }
+        { title: 'Tableau de Bord', icon: LayoutDashboard, path: '/dashboard/school-admin', badge: null },
+        { title: 'Élèves', icon: Users, path: '/dashboard/students', badge: '450' },
+        { title: 'Professeurs', icon: GraduationCap, path: '/dashboard/teachers', badge: '28' },
+        { title: 'Classes', icon: School, path: '/dashboard/classes', badge: null },
+        { title: 'Notes & Bulletins', icon: FileText, path: '/dashboard/grades', badge: null },
+        { title: 'Présences', icon: UserCheck, path: '/dashboard/attendance', badge: null },
+        { title: 'Planning', icon: Calendar, path: '/dashboard/schedule', badge: null },
+        { title: 'Paiements', icon: CreditCard, path: '/dashboard/payments', badge: '8' },
+        { title: 'Rapports', icon: BarChart3, path: '/dashboard/reports', badge: null },
+        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: null }, // Ajouté pour school-admin
+        { title: 'Paramètres', icon: Settings, path: '/dashboard/settings', badge: null }
       ],
       'teacher': [
-        {
-          title: 'Tableau de Bord',
-          icon: LayoutDashboard,
-          path: '/dashboard/teacher',
-          badge: null
-        },
-        {
-          title: 'Mes Classes',
-          icon: School,
-          path: '/dashboard/my-classes',
-          badge: '6'
-        },
-        {
-          title: 'Mes Élèves',
-          icon: Users,
-          path: '/dashboard/my-students',
-          badge: '156'
-        },
-        {
-          title: 'Saisie Notes',
-          icon: BookOpen,
-          path: '/dashboard/grades-entry',
-          badge: null
-        },
-        {
-          title: 'Présences',
-          icon: UserCheck,
-          path: '/dashboard/attendance',
-          badge: null
-        },
-        {
-          title: 'Planning',
-          icon: Calendar,
-          path: '/dashboard/schedule',
-          badge: null
-        },
-        {
-          title: 'Devoirs',
-          icon: FileText,
-          path: '/dashboard/homework',
-          badge: '3'
-        },
-        {
-          title: 'Ressources',
-          icon: Library,
-          path: '/dashboard/resources',
-          badge: null
-        },
-        {
-          title: 'Statistiques',
-          icon: BarChart3,
-          path: '/dashboard/stats',
-          badge: null
-        }
+        { title: 'Tableau de Bord', icon: LayoutDashboard, path: '/dashboard/teacher', badge: null },
+        { title: 'Mes Classes', icon: School, path: '/dashboard/my-classes', badge: '6' },
+        { title: 'Mes Élèves', icon: Users, path: '/dashboard/my-students', badge: '156' },
+        { title: 'Saisie Notes', icon: BookOpen, path: '/dashboard/grades-entry', badge: null },
+        { title: 'Présences', icon: UserCheck, path: '/dashboard/attendance', badge: null },
+        { title: 'Planning', icon: Calendar, path: '/dashboard/schedule', badge: null },
+        { title: 'Devoirs', icon: FileText, path: '/dashboard/homework', badge: '3' },
+        { title: 'Ressources', icon: Library, path: '/dashboard/resources', badge: null },
+        { title: 'Statistiques', icon: BarChart3, path: '/dashboard/stats', badge: null },
+        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: null } // Ajouté pour teacher
       ],
       'parent': [
-        {
-          title: 'Tableau de Bord',
-          icon: LayoutDashboard,
-          path: '/dashboard/parent',
-          badge: null
-        },
-        {
-          title: 'Mes Enfants',
-          icon: Users,
-          path: '/dashboard/children',
-          badge: '2'
-        },
-        {
-          title: 'Notes & Bulletins',
-          icon: BookOpen,
-          path: '/dashboard/grades',
-          badge: null
-        },
-        {
-          title: 'Présences',
-          icon: UserCheck,
-          path: '/dashboard/attendance',
-          badge: null
-        },
-        {
-          title: 'Planning',
-          icon: Calendar,
-          path: '/dashboard/schedule',
-          badge: null
-        },
-        {
-          title: 'Devoirs',
-          icon: FileText,
-          path: '/dashboard/homework',
-          badge: '5'
-        },
-        {
-          title: 'Paiements',
-          icon: CreditCard,
-          path: '/dashboard/payments',
-          badge: null
-        },
-        {
-          title: 'Messages',
-          icon: MessageSquare,
-          path: '/dashboard/messages',
-          badge: '2'
-        },
-        {
-          title: 'Paramètres',
-          icon: Settings,
-          path: '/dashboard/settings',
-          badge: null
-        }
+        { title: 'Tableau de Bord', icon: LayoutDashboard, path: '/dashboard/parent', badge: null },
+        { title: 'Mes Enfants', icon: Users, path: '/dashboard/children', badge: '2' },
+        { title: 'Notes & Bulletins', icon: BookOpen, path: '/dashboard/grades', badge: null },
+        { title: 'Présences', icon: UserCheck, path: '/dashboard/attendance', badge: null },
+        { title: 'Planning', icon: Calendar, path: '/dashboard/schedule', badge: null },
+        { title: 'Devoirs', icon: FileText, path: '/dashboard/homework', badge: '5' },
+        { title: 'Paiements', icon: CreditCard, path: '/dashboard/payments', badge: null },
+        { title: 'Messages', icon: MessageSquare, path: '/dashboard/messages', badge: '2' },
+        { title: 'Paramètres', icon: Settings, path: '/dashboard/settings', badge: null }
       ],
       'student': [
-        {
-          title: 'Accueil',
-          icon: Home,
-          path: '/dashboard/student',
-          badge: null
-        },
-        {
-          title: 'Mes Notes',
-          icon: BookOpen,
-          path: '/dashboard/my-grades',
-          badge: null
-        },
-        {
-          title: 'Planning',
-          icon: Calendar,
-          path: '/dashboard/schedule',
-          badge: null
-        },
-        {
-          title: 'Devoirs',
-          icon: FileText,
-          path: '/dashboard/homework',
-          badge: '3'
-        },
-        {
-          title: 'Présences',
-          icon: UserCheck,
-          path: '/dashboard/attendance',
-          badge: null
-        },
-        {
-          title: 'Ressources',
-          icon: Library,
-          path: '/dashboard/resources',
-          badge: null
-        },
-        {
-          title: 'Calculatrice',
-          icon: Calculator,
-          path: '/dashboard/calculator',
-          badge: null
-        },
-        {
-          title: 'Récompenses',
-          icon: Award,
-          path: '/dashboard/rewards',
-          badge: '2'
-        },
-        {
-          title: 'Notifications',
-          icon: Bell,
-          path: '/dashboard/notifications',
-          badge: '5'
-        }
+        { title: 'Accueil', icon: Home, path: '/dashboard/student', badge: null },
+        { title: 'Mes Notes', icon: BookOpen, path: '/dashboard/my-grades', badge: null },
+        { title: 'Planning', icon: Calendar, path: '/dashboard/schedule', badge: null },
+        { title: 'Devoirs', icon: FileText, path: '/dashboard/homework', badge: '3' },
+        { title: 'Présences', icon: UserCheck, path: '/dashboard/attendance', badge: null },
+        { title: 'Ressources', icon: Library, path: '/dashboard/resources', badge: null },
+        { title: 'Calculatrice', icon: Calculator, path: '/dashboard/calculator', badge: null },
+        { title: 'Récompenses', icon: Award, path: '/dashboard/rewards', badge: '2' },
+        { title: 'Notifications', icon: Bell, path: '/dashboard/notifications', badge: '5' }
       ]
     };
 
@@ -337,9 +119,7 @@ const Sidebar = () => {
     <motion.div
       initial={{ x: -100 }}
       animate={{ x: 0 }}
-      className={`relative ${
-        isCollapsed ? 'w-20' : 'w-72'
-      } bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 transition-all duration-300 ease-in-out`}
+      className={`relative ${isCollapsed ? 'w-20' : 'w-72'} bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 transition-all duration-300 ease-in-out`}
     >
       {/* Header */}
       <div className="p-6 border-b border-slate-200 dark:border-slate-700">
@@ -387,8 +167,7 @@ const Sidebar = () => {
             <Link
               key={item.path}
               to={item.path}
-              className={`relative flex items-center space-x-3 px-4 py-3 rounded-2xl transition-all duration-300 group ${
-                isActive
+              className={`relative flex items-center space-x-3 px-4 py-3 rounded-2xl transition-all duration-300 group ${isActive
                   ? 'bg-gradient-to-r from-blue-500/10 to-violet-500/10 text-blue-600 dark:text-blue-400'
                   : 'hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
               }`}
@@ -410,10 +189,9 @@ const Sidebar = () => {
                 >
                   <span className="font-medium">{item.title}</span>
                   {item.badge && (
-                    <span className={`px-2 py-1 text-xs font-bold rounded-full ${
-                      isActive
+                    <span className={`px-2 py-1 text-xs font-bold rounded-full ${isActive
                         ? 'bg-blue-100 text-blue-600 dark:bg-blue-900 dark:text-blue-400'
-                        : 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-400'
+                        : 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-300'
                     }`}>
                       {item.badge}
                     </span>
@@ -437,17 +215,17 @@ const Sidebar = () => {
           className="absolute bottom-6 left-4 right-4 p-4 rounded-2xl bg-gradient-to-br from-blue-500/10 to-violet-500/10 border border-blue-500/20"
         >
           <h4 className="font-semibold text-slate-900 dark:text-white mb-2">
-            {user?.role === 'super-admin' ? 'Support Admin' : 'Besoin d\'aide ?'}
+            {user?.role === 'super-admin' ? 'Support Admin' : "Besoin d'aide ?"}
           </h4>
           <p className="text-sm text-slate-600 dark:text-slate-400 mb-3">
             {user?.role === 'super-admin' ? 'Gérer les tickets support' : 'Consultez notre documentation'}
           </p>
-          <button
-            onClick={handleLogout}
-            className="w-full py-2 px-4 rounded-xl bg-gradient-to-r from-red-500 to-pink-600 text-white text-sm font-medium hover:shadow-lg hover:shadow-red-500/25 transition-all duration-300"
+          <Link
+            to="/documentation" // Lien vers la documentation
+            className="w-full py-2 px-4 rounded-xl bg-gradient-to-r from-blue-500 to-violet-600 text-white text-sm font-medium hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300 text-center block"
           >
-            Déconnexion
-          </button>
+            Voir la documentation
+          </Link>
         </motion.div>
       )}
     </motion.div>

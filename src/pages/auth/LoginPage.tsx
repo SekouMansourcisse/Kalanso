@@ -142,7 +142,7 @@ const LoginPage = () => {
                       onChange={handleInputChange}
                       className="w-full pl-12 pr-4 py-4 rounded-2xl bg-white/50 dark:bg-white/10 border border-white/20 focus:border-blue-500/50 focus:ring-4 focus:ring-blue-500/10 outline-none transition-all duration-300 text-slate-900 dark:text-white placeholder-slate-500"
                       placeholder="votre@email.com"
-                    />
+                    />  
                   </div>
                 </div>
 
