@@ -72,7 +72,8 @@ const Sidebar = () => {
         { title: 'Devoirs', icon: FileText, path: '/dashboard/homework', badge: '3' },
         { title: 'Ressources', icon: Library, path: '/dashboard/resources', badge: null },
         { title: 'Statistiques', icon: BarChart3, path: '/dashboard/stats', badge: null },
-        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: null } // Ajouté pour teacher
+        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: null }, // Ajouté pour teacher
+        { title: 'Paramètres', icon: Settings, path: '/dashboard/settings', badge: null }
       ],
       'parent': [
         { title: 'Tableau de Bord', icon: LayoutDashboard, path: '/dashboard/parent', badge: null },
@@ -83,6 +84,7 @@ const Sidebar = () => {
         { title: 'Devoirs', icon: FileText, path: '/dashboard/homework', badge: '5' },
         { title: 'Paiements', icon: CreditCard, path: '/dashboard/payments', badge: null },
         { title: 'Messages', icon: MessageSquare, path: '/dashboard/messages', badge: '2' },
+        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: null },
         { title: 'Paramètres', icon: Settings, path: '/dashboard/settings', badge: null }
       ],
       'student': [
@@ -94,7 +96,9 @@ const Sidebar = () => {
         { title: 'Ressources', icon: Library, path: '/dashboard/resources', badge: null },
         { title: 'Calculatrice', icon: Calculator, path: '/dashboard/calculator', badge: null },
         { title: 'Récompenses', icon: Award, path: '/dashboard/rewards', badge: '2' },
-        { title: 'Notifications', icon: Bell, path: '/dashboard/notifications', badge: '5' }
+        { title: 'Notifications', icon: Bell, path: '/dashboard/notifications', badge: '5' },
+        { title: 'Support', icon: MessageSquare, path: '/dashboard/support', badge: null },
+        { title: 'Paramètres', icon: Settings, path: '/dashboard/settings', badge: null }
       ]
     };
 
@@ -119,10 +123,10 @@ const Sidebar = () => {
     <motion.div
       initial={{ x: -100 }}
       animate={{ x: 0 }}
-      className={`relative ${isCollapsed ? 'w-20' : 'w-72'} bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 transition-all duration-300 ease-in-out`}
+      className={`flex flex-col h-full ${isCollapsed ? 'w-20' : 'w-72'} bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 transition-all duration-300 ease-in-out`}
     >
       {/* Header */}
-      <div className="p-6 border-b border-slate-200 dark:border-slate-700">
+      <div className="flex-shrink-0 p-6 border-b border-slate-200 dark:border-slate-700">
         <div className="flex items-center justify-between">
           {!isCollapsed && (
             <motion.div
@@ -158,7 +162,7 @@ const Sidebar = () => {
       </div>
 
       {/* Navigation */}
-      <nav className="p-4 space-y-2">
+      <nav className="flex-grow p-4 space-y-2 overflow-y-auto">
         {menuItems.map((item) => {
           const isActive = location.pathname === item.path;
           const Icon = item.icon;
@@ -192,7 +196,7 @@ const Sidebar = () => {
                     <span className={`px-2 py-1 text-xs font-bold rounded-full ${isActive
                         ? 'bg-blue-100 text-blue-600 dark:bg-blue-900 dark:text-blue-400'
                         : 'bg-slate-100 text-slate-600 dark:bg-slate-700 dark:text-slate-300'
-                    }`}>
+                    }`} >
                       {item.badge}
                     </span>
                   )}
@@ -212,7 +216,7 @@ const Sidebar = () => {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="absolute bottom-6 left-4 right-4 p-4 rounded-2xl bg-gradient-to-br from-blue-500/10 to-violet-500/10 border border-blue-500/20"
+          className="flex-shrink-0 m-4 p-4 rounded-2xl bg-gradient-to-br from-blue-500/10 to-violet-500/10 border border-blue-500/20"
         >
           <h4 className="font-semibold text-slate-900 dark:text-white mb-2">
             {user?.role === 'super-admin' ? 'Support Admin' : "Besoin d'aide ?"}
